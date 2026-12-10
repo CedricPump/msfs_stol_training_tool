@@ -140,6 +140,20 @@
 		"start_hdg": 171
 	},
 	{
+		"title": "M54 - Lebanon N (Music City)",
+		"start_lat": 36.19047118157286,
+		"start_long": -86.31308084317043,
+		"start_alt": 171.3393475681723,
+		"start_hdg": 46.618819502074025
+	},
+	{
+		"title": "M54 - Lebanon S (Music City)",
+		"start_lat": 36.191636920070074,
+		"start_long": -86.31161209446252,
+		"start_alt": 172.34487831544368,
+		"start_hdg": 222.29337756130843
+	},
+	{
 		"title": "KSLR - Sulphur Springs N (Lonestar)",
 		"start_lat": 33.159031,
 		"start_long": -95.620804,

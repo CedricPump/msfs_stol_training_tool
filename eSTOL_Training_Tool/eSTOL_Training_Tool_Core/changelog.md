@@ -1,3 +1,7 @@
+v1.5.5
+
+- added presets M54 Lebanon
+
 v1.5.4
 
 - fixed 2024 XCub gear index shift
