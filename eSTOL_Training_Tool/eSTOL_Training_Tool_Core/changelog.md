@@ -1,3 +1,11 @@
+v1.5.7
+
+- improved presets Lonestar 2026
+
+v1.5.6
+
+- added presets Lonestar 2026
+
 v1.5.5
 
 - added presets M54 Lebanon

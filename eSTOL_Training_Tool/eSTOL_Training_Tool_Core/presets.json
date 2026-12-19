@@ -154,18 +154,32 @@
 		"start_hdg": 222.29337756130843
 	},
 	{
-		"title": "KSLR - Sulphur Springs N (Lonestar)",
+		"title": "KSLR - Sulphur Springs N 2025 (Lonestar)",
 		"start_lat": 33.159031,
 		"start_long": -95.620804,
 		"start_alt": 144,
 		"start_hdg": 9
 	},
 	{
-		"title": "KSLR - Sulphur Springs S (Lonestar)",
+		"title": "KSLR - Sulphur Springs S 2025 (Lonestar)",
 		"start_lat": 33.160656,
 		"start_long": -95.620472,
 		"start_alt": 144,
 		"start_hdg": 189
+	},
+	{
+		"title": "KSLR - Lonestar N 2026",
+		"start_lat": 33.15902406696427,
+		"start_long": -95.62064657979325,
+		"start_alt": 145,
+		"start_hdg": 8.804758669927583
+	},
+	{
+		"title": "KSLR - Lonestar S 2026",
+		"start_lat": 33.16064960144062,
+		"start_long": -95.62032148707694,
+		"start_alt": 145,
+		"start_hdg": 189.41909622792144
 	},
 	{
 		"title": "ESTOL - National eSTOL Training Grounds N",
